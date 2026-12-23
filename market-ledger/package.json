@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-market-ledger",
+  "version": "0.1.0",
+  "description": "Record fictional market supply purchases against 80 points, prevent overspending and undo entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "market-ledger.css",
+    "market-ledger.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "market-ledger"
+  }
+}
