@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-crate-stack",
+  "version": "0.1.0",
+  "description": "Calculate fictional storage crates needed for a quantity of goods; preview the stack and unused positions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "crate-stack.css",
+    "crate-stack.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "crate-stack"
+  }
+}
