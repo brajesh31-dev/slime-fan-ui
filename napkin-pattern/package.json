@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-napkin-pattern",
+  "version": "0.1.0",
+  "description": "Design a fictional decorative napkin motif with adjustable repeated shapes and colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "napkin-pattern.css",
+    "napkin-pattern.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "napkin-pattern"
+  }
+}
