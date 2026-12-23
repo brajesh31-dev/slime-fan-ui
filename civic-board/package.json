@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-civic-board",
+  "version": "0.1.0",
+  "description": "Advance fictional civic tasks through planned, underway and finished stages, with undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "civic-board.css",
+    "civic-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "civic-board"
+  }
+}
