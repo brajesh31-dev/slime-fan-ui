@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-event-calendar",
+  "version": "0.1.0",
+  "description": "Place fictional town events into a seven-day schedule, reject busy dates and remove events.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "event-calendar.css",
+    "event-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "event-calendar"
+  }
+}
