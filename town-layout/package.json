@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-town-layout",
+  "version": "0.1.0",
+  "description": "Place fictional town features on a 3\u00d73 map, choose feature type and count each placed type.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "town-layout.css",
+    "town-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "town-layout"
+  }
+}
