@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-planter-colors",
+  "version": "0.1.0",
+  "description": "Arrange fictional decorative flowers in six planters, mix colors and remove individual plants.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "planter-colors.css",
+    "planter-colors.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "planter-colors"
+  }
+}
