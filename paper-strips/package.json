@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-paper-strips",
+  "version": "0.1.0",
+  "description": "Calculate how many equal decorative paper strips fit into a virtual sheet and view the remainder.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-strips.css",
+    "paper-strips.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "paper-strips"
+  }
+}
