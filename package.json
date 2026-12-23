@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/slime-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional turquoise town market components inspired by That Time I Got Reincarnated as a Slime, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "market-stalls",
+    "market-inventory",
+    "fabric-display",
+    "market-ledger",
+    "market-day",
+    "basket-share",
+    "crate-stack",
+    "tea-table",
+    "guest-rooms",
+    "seating-cards",
+    "host-supplies",
+    "napkin-pattern",
+    "welcome-letter",
+    "town-layout",
+    "garden-paths",
+    "planter-colors",
+    "civic-board",
+    "event-calendar",
+    "resource-chart",
+    "patchwork-tiles",
+    "fruit-pairs",
+    "paper-strips",
+    "garden-maze",
+    "lantern-ornaments",
+    "town-story"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "tempest-market",
+    "civic-tools",
+    "decorative-crafts",
+    "accessibility"
+  ]
+}
