@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-seating-cards",
+  "version": "0.1.0",
+  "description": "Assign fictional guests to six numbered seats, prevent duplicate bookings and release each seat.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "seating-cards.css",
+    "seating-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "seating-cards"
+  }
+}
