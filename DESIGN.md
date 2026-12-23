@@ -1,0 +1,3 @@
+# That Time I Got Reincarnated as a Slime visual language
+
+Turquoise canopies, honey-wood panels, garden greens and soft parchment evoke an open-air Tempest market. Every chapter has original fan-inspired artwork and a live model; the first allocates illustrated vendor portraits to booths in two sessions, prohibits concurrent duplicate vendor bookings, and supports release and undo. Peaceful fictional market records only, no real transactions or personal records. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
