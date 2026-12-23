@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-patchwork-tiles",
+  "version": "0.1.0",
+  "description": "Paint decorative textile squares with optional diagonal reflection, count colored tiles and undo strokes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "patchwork-tiles.css",
+    "patchwork-tiles.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "patchwork-tiles"
+  }
+}
