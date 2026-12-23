@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-garden-maze",
+  "version": "0.1.0",
+  "description": "Guide a fictional paper marker through a garden maze, prevent movement into blocked cells and count steps.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-maze.css",
+    "garden-maze.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "garden-maze"
+  }
+}
