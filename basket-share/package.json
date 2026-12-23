@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-basket-share",
+  "version": "0.1.0",
+  "description": "Divide fictional produce units evenly into baskets, show leftover units and fill each basket visually.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "basket-share.css",
+    "basket-share.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "basket-share"
+  }
+}
