@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/slime-tea-table",
+  "version": "0.1.0",
+  "description": "Arrange fictional porcelain cup designs in eight tray positions, count occupied positions and clear.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tea-table.css",
+    "tea-table.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/slime-fan-ui.git",
+    "directory": "tea-table"
+  }
+}
