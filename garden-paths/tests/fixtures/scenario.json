@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "garden-paths",
+  "scenario": "Source-specific Garden Paths native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#distance",
+      "expected": "250 fictional paces"
+    },
+    {
+      "kind": "count",
+      "selector": "#path-map line",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#route",
+        "value": "fountain"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "284 fictional paces"
+        },
+        {
+          "kind": "count",
+          "selector": "#path-map line",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#route",
+        "value": "orchard"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "285 fictional paces"
+        },
+        {
+          "kind": "count",
+          "selector": "#path-map line",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#route",
+        "value": "direct"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "250 fictional paces"
+        },
+        {
+          "kind": "count",
+          "selector": "#path-map line",
+          "expected": 1
+        }
+      ]
+    }
+  ]
+}
