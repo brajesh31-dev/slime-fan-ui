@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "napkin-pattern",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "napkin-pattern.js",
+    "style": "napkin-pattern.css",
+    "art": "assets/napkin-pattern.webp",
+    "sha256": {
+      "index.html": "229dcb94d04c395042adc9acd2713b93b0dadb6390d9bc9cc6274a30dc400740",
+      "napkin-pattern.js": "84d4f75dd752a5401f573fd4dd9a5c509d0ddec181dc37e1aa4ad2d553cc4843",
+      "napkin-pattern.css": "e0027dd987da03db91b64db7dd9bbac94dca901727a6bf274ee5733e792556eb",
+      "assets/napkin-pattern.webp": "293b7f7eb39e3631aea59c27358e0aef57d39c9c89b8948a694e4d54ad1ba6dd"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-napkin-pattern",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#rows",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rows",
+        "type": "range",
+        "min": "2",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#cols",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "cols",
+        "type": "range",
+        "min": "2",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#pattern",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "pattern",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Rows and columns each2–6, selected motif repeats in CSS grid; alternating text color by flat index. Summary rows×columns, not separate types. No actual manufacturing, product design guarantee or export."
+}
