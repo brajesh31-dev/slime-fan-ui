@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "market-inventory",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "market-inventory.js",
+    "style": "market-inventory.css",
+    "art": "assets/market-inventory.webp",
+    "sha256": {
+      "index.html": "9569bbafa836443e3b17801645ba855cc5efde0cb739c8c3d77c8bf4fe31d23d",
+      "market-inventory.js": "855e0772d38e5fa4fcccafb07ee8df5f897f9f8755bc16e2efceb0bfbddd2538",
+      "market-inventory.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc",
+      "assets/market-inventory.webp": "706e0ade5791ca6ae3ef4cede1eb7efe679f60aac4cb8233830a6c7f6004801c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-market-inventory",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#goods",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "goods",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed invented goods, category filter and lowercase untrimmed title search combine; sort name locale or ascending stock. No editing, purchasing or actual inventory. Fixed list includes decorative food-label names only, no dietary guidance."
+}
