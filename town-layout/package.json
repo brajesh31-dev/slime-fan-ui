@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-town-layout",
   "version": "0.1.0",
+  "private": true,
   "description": "Place fictional town features on a 3\u00d73 map, choose feature type and count each placed type.",
   "license": "MIT",
   "files": [
