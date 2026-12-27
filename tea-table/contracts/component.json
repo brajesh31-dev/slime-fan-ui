@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-table",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "tea-table.js",
+    "style": "tea-table.css",
+    "art": "assets/tea-table.webp",
+    "sha256": {
+      "index.html": "fbd2c431fd9e62a529f147905a031164c0125e827a4df0422c5e2c083d7f6702",
+      "tea-table.js": "c53cc437fbea2a8ac13e36e5031ed6d4f19720d3af22855f667f622f8818235a",
+      "tea-table.css": "1ee69ddc4b147f7a88138143f273454edca74b00252f580c9fd60b4033924a86",
+      "assets/tea-table.webp": "73a080edab79c6863d13e2e8bbe7bd9e35fa72cc68d25117d2a8155e7e024294"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-tea-table",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#design",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "design"
+      }
+    },
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight mock slots empty; clicking empty inserts chosen design, occupied clears regardless current design. To replace, clear then place. Duplicates allowed, Clear empties all. No real tea preparation, food/drink handling or service."
+}
