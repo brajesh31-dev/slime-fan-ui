@@ -1,0 +1,65 @@
+{
+  "component": "town-layout",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-town-layout",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "feature": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "Market",
+          "label": "Market"
+        },
+        {
+          "value": "Library",
+          "label": "Library"
+        }
+      ]
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "map": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "legend": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "feature": "read selected toy feature on empty plot click",
+    "reset": "click: empty plots"
+  },
+  "runtime": "town-layout.js",
+  "illustration": "assets/town-layout.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
