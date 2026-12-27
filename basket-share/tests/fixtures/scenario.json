@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "basket-share",
+  "sourceSha256": "1f34b8cb31d39c6a57616a683e8bf46a1724179f236a59fdf6e8f62409f798a7",
+  "scenario": "Native mock units1–60 and baskets2–8; each gets floor(units/baskets) decorative tokens, remainder modulo. One card per basket, zero share valid. No actual food distribution, dietary or storage guidance.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#left",
+      "expected": "3 left over"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#units",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#left",
+          "expected": "1 left over"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#baskets .card:first-child strong",
+          "expected": "Basket 1 · 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#units",
+        "value": "16"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#left",
+          "expected": "0 left over"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
