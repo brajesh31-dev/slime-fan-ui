@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "napkin-pattern",
+  "sourceSha256": "84d4f75dd752a5401f573fd4dd9a5c509d0ddec181dc37e1aa4ad2d553cc4843",
+  "scenario": "Rows and columns each2–6, selected motif repeats in CSS grid; alternating text color by flat index. Summary rows×columns, not separate types. No actual manufacturing, product design guarantee or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 MOTIFS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rows",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "◆"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cols",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 MOTIFS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
