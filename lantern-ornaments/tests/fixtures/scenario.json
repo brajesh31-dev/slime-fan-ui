@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "lantern-ornaments",
+  "scenario": "Source-specific Lantern Ornaments native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 ORNAMENTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#lanterns span",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 ORNAMENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#lanterns span",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Turquoise"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 ORNAMENTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#glow",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 ORNAMENTS"
+        },
+        {
+          "kind": "value",
+          "selector": "#glow",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Honey"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 ORNAMENTS"
+        }
+      ]
+    }
+  ]
+}
