@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "component": "resource-chart",
+  "scenario": "Source-specific Resource Chart native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "23/45 POINTS"
+    },
+    {
+      "kind": "text",
+      "selector": "#progress",
+      "expected": "51% complete"
+    },
+    {
+      "kind": "count",
+      "selector": "#resources progress",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#garden",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "33/45 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "73% complete"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#craft",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25/45 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#event",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20/45 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "44% complete"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#craft",
+        "value": "15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "35/45 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#event",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "45/45 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "100% complete"
+        }
+      ]
+    }
+  ]
+}
