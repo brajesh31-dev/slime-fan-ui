@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-resource-chart",
   "version": "0.1.0",
+  "private": true,
   "description": "Track fictional resource points across garden, craft and public-event goals; calculate the weighted total completion.",
   "license": "MIT",
   "files": [
