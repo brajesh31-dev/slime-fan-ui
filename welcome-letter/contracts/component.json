@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "welcome-letter",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "welcome-letter.js",
+    "style": "welcome-letter.css",
+    "art": "assets/welcome-letter.webp",
+    "sha256": {
+      "index.html": "1e0afc0caffc090034aeb3dccccaa04a6e4d968a33c45ba22ee9b04cbbd88fc8",
+      "welcome-letter.js": "9d49c18f8e8f9237378ce6755af6fbb7d96bac5d9df60e16924939184ebdfc4a",
+      "welcome-letter.css": "d38c7b1dfebd2e3bd58e2e0d0e2844e0e7be099d898d1ba2fe7efffa12e6a681",
+      "assets/welcome-letter.webp": "f9d5dd9fac655d60341c0541b2b3e5abe530b30295d7ad991baed58e91ae417b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-welcome-letter",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#guest",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "guest",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "body",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#host",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "host",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#to",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#copy",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "copy"
+      }
+    },
+    {
+      "selector": "#from",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "from"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native guest/body/host raw strings mirrored text with greeting/closing; no validation, empty values allowed. Explicit local text download uses fixed branded filename embedded in runtime, held source-only by strict boundary. New fixture sets synthetic names/body, no download performed, no actual message, contact or event."
+}
