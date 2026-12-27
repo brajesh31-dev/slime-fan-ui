@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "host-supplies",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "host-supplies.js",
+    "style": "host-supplies.css",
+    "art": "assets/host-supplies.webp",
+    "sha256": {
+      "index.html": "bd47800a9a2a18e63425a242e9b45ca29062040f4aab86a95a35e1e68e6d9c3a",
+      "host-supplies.js": "8ef1678f6b4e9ef745937e40680ff35aaad0a68ca3df10e840996a290bd10703",
+      "host-supplies.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc",
+      "assets/host-supplies.webp": "41352fffed42f737543257fd312b6bc20817aba4ed0d98e19024717c7f0f6046"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-host-supplies",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#item",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "item"
+      }
+    },
+    {
+      "selector": "#amount",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "amount",
+        "type": "number",
+        "min": "0",
+        "max": "50"
+      }
+    },
+    {
+      "selector": "#update",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "update"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#supplies",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "supplies",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#missing",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "missing",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed requirements Cups8/Napkins12/Trays4 with initial availability4/8/4. Update sets selected count integer0–50; blank coerces0, invalid silently ignored. Missing per category max(0,required-available), surplus never offsets other shortage. No actual inventory or purchases."
+}
