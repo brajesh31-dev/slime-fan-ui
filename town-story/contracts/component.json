@@ -1,0 +1,45 @@
+{
+  "component": "town-story",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-town-story",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "check": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "story": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "check": "click: compare current local order",
+    "reset": "click: fixed initial sequence/clear verdict"
+  },
+  "runtime": "town-story.js",
+  "illustration": "assets/town-story.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
