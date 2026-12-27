@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "market-ledger",
+  "sourceSha256": "47ae180f3731745103808ad70d81c59203faed780adfbde71fd81ead3c3fe3f5",
+  "scenario": "Fixed invented 80-point budget, Add trims nonempty supply and integer points1–remaining, duplicate names allowed. Rejection leaves entries unchanged; previous status can remain after valid action. Undo pops latest entry. No currency, real purchasing or payments.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#balance",
+      "expected": "80 points left"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "68 points left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "80"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "68 points left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Invalid item or insufficient points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "80 points left"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
