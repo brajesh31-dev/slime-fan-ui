@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-napkin-pattern",
   "version": "0.1.0",
+  "private": true,
   "description": "Design a fictional decorative napkin motif with adjustable repeated shapes and colors.",
   "license": "MIT",
   "files": [
