@@ -1,0 +1,45 @@
+{
+  "component": "civic-board",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-civic-board",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "columns"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: restore previous stage array",
+    "reset": "click: restore fixed initial sample"
+  },
+  "runtime": "civic-board.js",
+  "illustration": "assets/civic-board.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
