@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "basket-share",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "basket-share.js",
+    "style": "basket-share.css",
+    "art": "assets/basket-share.webp",
+    "sha256": {
+      "index.html": "75c579753d89bd53d66cfc228a23957dfc5d74317d2f3f3fa7fc85918fb0d642",
+      "basket-share.js": "1f34b8cb31d39c6a57616a683e8bf46a1724179f236a59fdf6e8f62409f798a7",
+      "basket-share.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc",
+      "assets/basket-share.webp": "d90b4753f7238d1eca8ae443c322e940066e4c0fcaec6fddb1cb1a0d41ee2cbe"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-basket-share",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#units",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "units",
+        "type": "range",
+        "min": "1",
+        "max": "60"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "2",
+        "max": "8"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#baskets",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "baskets",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#left",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "left",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native mock units1–60 and baskets2–8; each gets floor(units/baskets) decorative tokens, remainder modulo. One card per basket, zero share valid. No actual food distribution, dietary or storage guidance."
+}
