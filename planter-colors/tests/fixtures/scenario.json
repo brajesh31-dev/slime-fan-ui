@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "component": "planter-colors",
+  "scenario": "Source-specific Planter Colors native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 PLANTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#planters button",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#planters button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#planters button:first-child",
+          "name": "aria-label",
+          "expected": "Planter 1: Turquoise"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#flower",
+        "value": "Pink"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#planters button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#planters button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#planters button:first-child",
+          "name": "aria-label",
+          "expected": "Planter 1: Empty"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#planters button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 PLANTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#planters button:first-child",
+          "name": "aria-label",
+          "expected": "Planter 1: Pink"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 PLANTED"
+        }
+      ]
+    }
+  ]
+}
