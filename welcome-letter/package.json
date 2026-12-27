@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-welcome-letter",
   "version": "0.1.0",
+  "private": true,
   "description": "Compose a fictional welcome letter with live preview and download a local text copy.",
   "license": "MIT",
   "files": [
