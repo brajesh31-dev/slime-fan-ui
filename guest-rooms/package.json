@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-guest-rooms",
   "version": "0.1.0",
+  "private": true,
   "description": "Allocate fictional guest-room requests to rooms and show the number of available spaces.",
   "license": "MIT",
   "files": [
