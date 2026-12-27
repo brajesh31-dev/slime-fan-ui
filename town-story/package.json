@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-town-story",
   "version": "0.1.0",
+  "private": true,
   "description": "Reorder four fictional market-day story captions, check the sequence and restore the initial puzzle.",
   "license": "MIT",
   "files": [
