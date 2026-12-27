@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "market-day",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "market-day.js",
+    "style": "market-day.css",
+    "art": "assets/market-day.webp",
+    "sha256": {
+      "index.html": "19afdb40a1133eeec3707dc80e0c72bcb23c3a3be9cb6bca8c54f2f88dcb0d5d",
+      "market-day.js": "8fc4b03b47f608ff3f76ca35b825a20dcf25eb262a9e1bd75fa8e3a02cae1900",
+      "market-day.css": "2be230c15959982b4a4db83827b3f33fe8a3e51d8cf70b5bce2799a6d19bc2b0",
+      "assets/market-day.webp": "cacd789e1cc1d607d9a9dfa070d2e7540d4d3d86c556f61e0dab0d797b12326e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-market-day",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#ad",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ad",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#bd",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "bd",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#timeline",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "timeline"
+      }
+    },
+    {
+      "selector": "#overlap",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "overlap",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four native sliders define two invented start/duration windows in 180-minute track; overlap max(0,min(end)-max(start)). Touching endpoints zero. Amounts do not correspond to real dates, session scheduling, market bookings or actual coordination."
+}
