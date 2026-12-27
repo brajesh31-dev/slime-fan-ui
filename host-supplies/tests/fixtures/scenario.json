@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "host-supplies",
+  "sourceSha256": "8ef1678f6b4e9ef745937e40680ff35aaad0a68ca3df10e840996a290bd10703",
+  "scenario": "Fixed requirements Cups8/Napkins12/Trays4 with initial availability4/8/4. Update sets selected count integer0–50; blank coerces0, invalid silently ignored. Missing per category max(0,required-available), surplus never offsets other shortage. No actual inventory or purchases.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#missing",
+      "expected": "8 missing"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#amount",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "8 missing"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#update"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "4 missing"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#amount",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "4 missing"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#update"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "12 missing"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#amount",
+        "value": "51"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "12 missing"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#update"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "12 missing"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
