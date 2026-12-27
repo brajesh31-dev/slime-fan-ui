@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "seating-cards",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "seating-cards.js",
+    "style": "seating-cards.css",
+    "art": "assets/seating-cards.webp",
+    "sha256": {
+      "index.html": "134dee1aa6c425865c96c655de3a11d3746caf9b272c946aa1963bf58dd31d69",
+      "seating-cards.js": "419a8fc04df4a6f06656db92dd644c276f9b759e4d81bf9c398ab80d677965a0",
+      "seating-cards.css": "2d44008f071fa5a3c4574ec3a9d1884f258127b528d5db950525ef9109bb835b",
+      "assets/seating-cards.webp": "7dc5f2a60a4871aeae09a3c40b0b190890e97402f2a7f52caf7737a930f5786b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-seating-cards",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#guest",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "guest"
+      }
+    },
+    {
+      "selector": "#seats",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "seats",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#seats",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "seats",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six mock places, click empty uses native selected host-provided sample key if not already present, duplicate rejected. Click occupied clears irrespective selection; reset all. Source HTML named options excluded strict code artifact, runtime generic. No real seating, people/attendance or reservation."
+}
