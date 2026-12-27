@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "market-stalls",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "market-stalls.js",
+    "style": "market-stalls.css",
+    "art": "assets/market-stalls.webp",
+    "sha256": {
+      "index.html": "256a0059b2f0b63434a15978357e9d6bee24f5e68b396f605f291072dd8acc2d",
+      "market-stalls.js": "ad2609fb62426dab12d3aa3f2d7e1a6c51d4e820223bf3c73b1825b4d211f8de",
+      "market-stalls.css": "38dbf8f55641b513ba9299cdc01e6d9734669ace238aa4404bf5d5b70aebd88e",
+      "assets/market-stalls.webp": "695471d86786e7af7ec899e6afe889b4bc468d4631ff1286066c0367d6821839"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-market-stalls",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#vendors",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "vendors",
+        "class": "vendors"
+      }
+    },
+    {
+      "selector": "#stalls",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stalls",
+        "class": "stalls"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#vendors",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "vendors",
+        "class": "vendors"
+      }
+    },
+    {
+      "selector": "#stalls",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stalls",
+        "class": "stalls"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional vendors, six slots in two sessions of three. Click matching occupied vendor releases; other occupied rejects, duplicate vendor in same session rejects, same vendor in other session allowed. Accepted edits snapshot allocation; Clear snapshots even empty; Undo restores allocations only, current vendor selection retained. Held named franchise runtime + CSS WebP sprite. No actual market booking, vendors, trade or commerce."
+}
