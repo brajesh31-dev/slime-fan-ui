@@ -1,0 +1,21 @@
+# Integrating Tea Table
+
+Proposed strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized host markup required; actual publication pending and public npm deferred.
+
+Only after actual verified publication, visibility and authentication:
+
+```sh
+npm install @brajesh31-dev/slime-tea-table@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Use authorized [source markup](index.html) as selector contract; load [CSS](tea-table.css) and deferred [classic script](tea-table.js) once after nodes exist. Isolate page/iframe instead of duplicate same-document IDs. No import or custom event API.
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#design` | `HTMLSelectElement` |  |
+| `#tray` | `HTMLDivElement` |  |
+| `#clear` | `HTMLButtonElement` |  |
+
+Eight mock slots empty; clicking empty inserts chosen design, occupied clears regardless current design. To replace, clear then place. Duplicates allowed, Clear empties all. No real tea preparation, food/drink handling or service.
+
+Host persistence or real commerce/communications outside source. [API](API.md) · [Data contract](DATA-CONTRACT.md)
