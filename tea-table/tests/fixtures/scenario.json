@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-table",
+  "sourceSha256": "c53cc437fbea2a8ac13e36e5031ed6d4f19720d3af22855f667f622f8818235a",
+  "scenario": "Eight mock slots empty; clicking empty inserts chosen design, occupied clears regardless current design. To replace, clear then place. Duplicates allowed, Clear empties all. No real tea preparation, food/drink handling or service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/8 PLACED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Place 1: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/8 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#design",
+        "value": "Honey"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/8 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Place 1: Turquoise"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/8 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Place 1: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/8 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/8 PLACED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
