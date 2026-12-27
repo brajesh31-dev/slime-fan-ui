@@ -1,0 +1,59 @@
+{
+  "component": "planter-colors",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-planter-colors",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "flower": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Turquoise",
+          "label": "Turquoise"
+        },
+        {
+          "value": "Pink",
+          "label": "Pink"
+        },
+        {
+          "value": "Golden",
+          "label": "Golden"
+        }
+      ]
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "planters": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "flower": "read selected decorative shade on empty click",
+    "reset": "click: empty planters"
+  },
+  "runtime": "planter-colors.js",
+  "illustration": "assets/planter-colors.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
