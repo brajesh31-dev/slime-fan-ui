@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "guest-rooms",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "guest-rooms.js",
+    "style": "guest-rooms.css",
+    "art": "assets/guest-rooms.webp",
+    "sha256": {
+      "index.html": "77995395ff1bb4a841bd918e3c948df5c89f638a5aca3c8338422f3b71aa3aa0",
+      "guest-rooms.js": "78d8147075ae0812b069a066a30214740cde0c7524ab286f5059fbeffb670559",
+      "guest-rooms.css": "143c9e58ca6f54d00b9de1f0dd1fb5ed562797531404451c5c55306356c37413",
+      "assets/guest-rooms.webp": "6471c911db449802fb74df0c35e891ab49402964c897d9cade956a85e707b9db"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-guest-rooms",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#guest",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "guest",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#people",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "people",
+        "type": "number",
+        "min": "1",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#assign",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "assign"
+      }
+    },
+    {
+      "selector": "#rooms",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "rooms",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#rooms",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "rooms",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three invented rooms capacities2/4/6. Assign trimmed nonempty unique exact-case group and integer size>=1 to first available fitting room in fixed order; no room chosen manually. Duplicate same exact name across occupied rooms rejected, empty/unavailable rejected. Release clears group/count. Fictional token UI only, no real accommodation, bookings, personal records or commerce."
+}
