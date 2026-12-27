@@ -1,0 +1,72 @@
+{
+  "component": "patchwork-tiles",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-patchwork-tiles",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#167f80",
+          "label": "Turquoise"
+        },
+        {
+          "value": "#c99354",
+          "label": "Honey"
+        },
+        {
+          "value": "#72965d",
+          "label": "Garden"
+        }
+      ]
+    },
+    "mirror": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "patchwork": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "color": "read palette on tile click",
+    "mirror": "read diagonal reflection flag",
+    "undo": "click: previous array snapshot",
+    "reset": "click: snapshot then clear"
+  },
+  "runtime": "patchwork-tiles.js",
+  "illustration": "assets/patchwork-tiles.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
