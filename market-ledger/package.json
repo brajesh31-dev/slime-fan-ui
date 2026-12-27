@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-market-ledger",
   "version": "0.1.0",
+  "private": true,
   "description": "Record fictional market supply purchases against 80 points, prevent overspending and undo entries.",
   "license": "MIT",
   "files": [
