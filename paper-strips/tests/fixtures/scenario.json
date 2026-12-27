@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "paper-strips",
+  "scenario": "Source-specific Paper Strips native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "5 strips \u00b7 0 left"
+    },
+    {
+      "kind": "count",
+      "selector": "#strips span",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#strip",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "3 strips \u00b7 0 left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sheet",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1 strips \u00b7 5 left"
+        },
+        {
+          "kind": "count",
+          "selector": "#strips .left",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#strip",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 strips \u00b7 25 left"
+        },
+        {
+          "kind": "count",
+          "selector": "#strips span",
+          "expected": 1
+        }
+      ]
+    }
+  ]
+}
