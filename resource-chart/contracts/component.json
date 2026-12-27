@@ -1,0 +1,71 @@
+{
+  "component": "resource-chart",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-resource-chart",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "garden": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "10"
+      }
+    },
+    "craft": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "15",
+        "value": "8"
+      }
+    },
+    "event": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "value": "5"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "resources": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "progress": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "garden": "input: fictional Garden points",
+    "craft": "input: fictional Craft points",
+    "event": "input: fictional Event points"
+  },
+  "runtime": "resource-chart.js",
+  "illustration": "assets/resource-chart.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
