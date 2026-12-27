@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "fabric-display",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "fabric-display.js",
+    "style": "fabric-display.css",
+    "art": "assets/fabric-display.webp",
+    "sha256": {
+      "index.html": "3bc2dcf40ba27d8b5e1b12792d52fee16c3e9a1eca98da22fdd8c7d184e10248",
+      "fabric-display.js": "0217c06d7b01c12d9a94c7ca3a0f917a5308b435f510c5247989d1eed890e5ff",
+      "fabric-display.css": "098359ff341930c2587a5c6a8cfb1e88afd550b29bcae9ffd526061c708e6dc5",
+      "assets/fabric-display.webp": "c29fdc595cd53748233413e49997ef4bef26f05871a94cb3bc7775f0bfdd385c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-fabric-display",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#width",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "width",
+        "type": "range",
+        "min": "5",
+        "max": "35"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#direction",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "direction"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#fabric",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "fabric",
+        "class": "fabric"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Stripe width5–35, actual direction option 0/90/45 and color hex build repeating CSS linear-gradient of equal colored/cream bands. Summary stripe width only. No actual textile production, material/chemical instructions or export."
+}
