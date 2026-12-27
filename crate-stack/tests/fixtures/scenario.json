@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "crate-stack",
+  "sourceSha256": "486e364ae092f56a558a42735cf6e20bf092bb52326300b9be942624b2e55dd6",
+  "scenario": "Native mock goods1–80 capacity2–12; total count ceiling division, spare slots count×capacity−goods. Rendering capped to first20 spans even if count>20; reported total remains exact model count. No real packaging, shipping, load-bearing or food storage.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "5 crates · 3 spare"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#goods",
+        "value": "80"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "10 crates · 0 spare"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#capacity",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "40 crates · 0 spare"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#goods",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "2 crates · 1 spare"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
