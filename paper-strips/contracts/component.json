@@ -1,0 +1,61 @@
+{
+  "component": "paper-strips",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-paper-strips",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "sheet": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "100",
+        "value": "60"
+      }
+    },
+    "strip": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "30",
+        "value": "12"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "strips": {
+      "tag": "div",
+      "attributes": {
+        "class": "strips"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "sheet": "input: toy total amount",
+    "strip": "input: positive toy divisor"
+  },
+  "runtime": "paper-strips.js",
+  "illustration": "assets/paper-strips.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
