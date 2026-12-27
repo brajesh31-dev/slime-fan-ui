@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "market-ledger",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "market-ledger.js",
+    "style": "market-ledger.css",
+    "art": "assets/market-ledger.webp",
+    "sha256": {
+      "index.html": "95359bff0960230926220f448485ecabde1eb219c166f60a3f21eb3b37e4cb92",
+      "market-ledger.js": "47ae180f3731745103808ad70d81c59203faed780adfbde71fd81ead3c3fe3f5",
+      "market-ledger.css": "143c9e58ca6f54d00b9de1f0dd1fb5ed562797531404451c5c55306356c37413",
+      "assets/market-ledger.webp": "25edad6d77ad71ebb700687063befa5accf2c28ab5e735cab5c484e4be81d8ea"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-market-ledger",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#item",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "item",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "points",
+        "type": "number",
+        "min": "1",
+        "max": "80"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#ledger",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "ledger",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#balance",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "balance",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed invented 80-point budget, Add trims nonempty supply and integer points1–remaining, duplicate names allowed. Rejection leaves entries unchanged; previous status can remain after valid action. Undo pops latest entry. No currency, real purchasing or payments."
+}
