@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "welcome-letter",
+  "sourceSha256": "9d49c18f8e8f9237378ce6755af6fbb7d96bac5d9df60e16924939184ebdfc4a",
+  "scenario": "Native guest/body/host raw strings mirrored text with greeting/closing; no validation, empty values allowed. Explicit local text download uses fixed branded filename embedded in runtime, held source-only by strict boundary. New fixture sets synthetic names/body, no download performed, no actual message, contact or event.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#to",
+      "expected": "Dear Travelers,"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#guest",
+        "value": "Sample visitor"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#to",
+          "expected": "Dear Sample visitor,"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Sample welcome note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#copy",
+          "expected": "Sample welcome note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#host",
+        "value": "Sample host"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#from",
+          "expected": "From Sample host"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
