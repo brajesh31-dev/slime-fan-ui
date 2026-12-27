@@ -12,6 +12,6 @@ Town: Town Layout nine decorative features/toggle/count, Garden Paths preset fou
 
 Puzzles/craft: Patchwork diagonal mirror and snapshot, Fruit Pairs fixed matching, Paper Strips integer virtual-sheet arithmetic, Garden Maze 4×4 local marker with blocked no-op and accepted step count, Lantern Ornaments decorative spans and color, Town Story Up and Check local fixed sequence. No actual tool use, hazardous advice, gambling or practical planning.
 
-## Candidate
+## Code-only consumer
 
 23 original eligible JS/CSS pairs plus umbrella; two holds. No HTML/art/neutral replacements/examples/new declarations/media. Host supplies matching labeled neutral markup before IIFE, cleared presentation. Seating Cards source HTML name options must not be replicated in new candidate. Authorized source markup/art separate test fixture only, actual installed script/style response path and bytes verified, no source fallback. [Installation](INSTALLATION.md), [Packages](PACKAGES.md), [Privacy](../PRIVACY.md).
