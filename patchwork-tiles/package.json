@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/slime-patchwork-tiles",
   "version": "0.1.0",
+  "private": true,
   "description": "Paint decorative textile squares with optional diagonal reflection, count colored tiles and undo strokes.",
   "license": "MIT",
   "files": [
