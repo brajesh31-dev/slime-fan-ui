@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "crate-stack",
+  "baselineCommit": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "source": {
+    "entry": "index.html",
+    "script": "crate-stack.js",
+    "style": "crate-stack.css",
+    "art": "assets/crate-stack.webp",
+    "sha256": {
+      "index.html": "033c14b27f424415851351c80d81a5cd8a04aa1b113ddfc27202649cda99b5bb",
+      "crate-stack.js": "486e364ae092f56a558a42735cf6e20bf092bb52326300b9be942624b2e55dd6",
+      "crate-stack.css": "a1407bea05057b5c9aadd3213d9039a9e968a225a794fc16f2e480bd02755738",
+      "assets/crate-stack.webp": "b1efae993983815177a20e49d6372bf9b57dc657aadaf404bcfd1ea0b5e2fd62"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/slime-crate-stack",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#goods",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "goods",
+        "type": "range",
+        "min": "1",
+        "max": "80"
+      }
+    },
+    {
+      "selector": "#capacity",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "capacity",
+        "type": "range",
+        "min": "2",
+        "max": "12"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stack",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stack",
+        "class": "stack"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native mock goods1–80 capacity2–12; total count ceiling division, spare slots count×capacity−goods. Rendering capped to first20 spans even if count>20; reported total remains exact model count. No real packaging, shipping, load-bearing or food storage."
+}
