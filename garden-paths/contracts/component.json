@@ -1,0 +1,61 @@
+{
+  "component": "garden-paths",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-garden-paths",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "route": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "direct",
+          "label": "Market to garden"
+        },
+        {
+          "value": "fountain",
+          "label": "Via fountain"
+        },
+        {
+          "value": "orchard",
+          "label": "Via orchard"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "path-map": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 300 210",
+        "aria-label": "Fictional garden map"
+      }
+    },
+    "distance": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "route": "change: choose preset fictional drawing"
+  },
+  "runtime": "garden-paths.js",
+  "illustration": "assets/garden-paths.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
