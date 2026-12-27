@@ -1,0 +1,7 @@
+# Fictional local data boundary
+
+Every source page owns local closure state: market booth slots, fixed inventory filters, decorative CSS, toy ledger entries, model times, basket/crate counts, cup/room/seat slots, supply targets, fake letter preview, town plot glyphs/task cards/day keys, symbolic geometry/maze, art motifs and puzzle pairs. Reload/switching preview initializes document. No demonstrated backend/shared account/service storage. Host and extensions may independently observe data; normal HTTP serving may log requests.
+
+Use neutral aliases and synthetic values only. No actual market goods, transactions, money, financial records, health data, lodging, real guests, personal records, communications, routes or locations. Garden Paths symbolic segment sums, maze local paper puzzle, town grid abstract decorative glyphs and resource points. No real navigation/targeting, planning or safety guidance.
+
+Welcome Letter native guest/body/host preview has fixed branded source context and local text filename; source-only held. No actual file download or communication performed in audit. Market Stalls fixed portrait/name data held. Seating Cards reads generic host options, source HTML names excluded from package; host uses neutral values. Strict candidate excludes all art/HTML/examples/new declarations/media. No actual bookings or money transfers. [Security](SECURITY.md), [Notice](NOTICE.md), [Architecture](docs/ARCHITECTURE.md).
