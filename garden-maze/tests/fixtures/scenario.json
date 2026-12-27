@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "component": "garden-maze",
+  "scenario": "Source-specific Garden Maze native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#moves",
+      "expected": "0 steps"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "IN PROGRESS"
+    },
+    {
+      "kind": "count",
+      "selector": "#maze span",
+      "expected": 16
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#up"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "0 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#down"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "1 steps"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "1 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "0 steps"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        }
+      ]
+    }
+  ]
+}
