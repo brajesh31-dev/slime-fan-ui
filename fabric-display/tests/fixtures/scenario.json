@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "fabric-display",
+  "sourceSha256": "0217c06d7b01c12d9a94c7ca3a0f917a5308b435f510c5247989d1eed890e5ff",
+  "scenario": "Stripe width5–35, actual direction option 0/90/45 and color hex build repeating CSS linear-gradient of equal colored/cream bands. Summary stripe width only. No actual textile production, material/chemical instructions or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "15 PX STRIPES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25 PX STRIPES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#direction",
+        "value": "45"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25 PX STRIPES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#c99354"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25 PX STRIPES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
