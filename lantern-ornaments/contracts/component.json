@@ -1,0 +1,72 @@
+{
+  "component": "lantern-ornaments",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-lantern-ornaments",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "10",
+        "value": "5"
+      }
+    },
+    "glow": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "8"
+      }
+    },
+    "pattern": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Alternating",
+          "label": "Alternating"
+        },
+        {
+          "value": "Turquoise",
+          "label": "Turquoise"
+        },
+        {
+          "value": "Honey",
+          "label": "Honey"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "lanterns": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "count": "input: decorative span count",
+    "glow": "input: CSS shadow blur",
+    "pattern": "input: fixed decorative palette"
+  },
+  "runtime": "lantern-ornaments.js",
+  "illustration": "assets/lantern-ornaments.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
