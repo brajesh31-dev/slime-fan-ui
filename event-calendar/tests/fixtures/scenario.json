@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "component": "event-calendar",
+  "scenario": "Source-specific Event Calendar native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/7 DAYS"
+    },
+    {
+      "kind": "count",
+      "selector": "#week .card",
+      "expected": 7
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#event",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/7 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/7 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#week .card:first-child strong",
+          "expected": "Mon \u00b7 Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/7 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Day already scheduled"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Tue"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/7 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/7 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Day already scheduled"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#week .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/7 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#week .card:first-child strong",
+          "expected": "Mon \u00b7 Free"
+        }
+      ]
+    }
+  ]
+}
