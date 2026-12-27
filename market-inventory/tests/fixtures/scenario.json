@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "market-inventory",
+  "sourceSha256": "855e0772d38e5fa4fcccafb07ee8df5f897f9f8755bc16e2efceb0bfbddd2538",
+  "scenario": "Five fixed invented goods, category filter and lowercase untrimmed title search combine; sort name locale or ascending stock. No editing, purchasing or actual inventory. Fixed list includes decorative food-label names only, no dietary guidance.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 MATCHES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#category",
+        "value": "Craft"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 MATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "stock"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#goods .card:first-child",
+          "expected": "Paper flowers · Craft · 2 available"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "baskets"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#category",
+        "value": "Produce"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MATCHES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
