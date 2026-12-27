@@ -1,0 +1,83 @@
+{
+  "component": "event-calendar",
+  "baseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "package": "@brajesh31-dev/slime-event-calendar",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "event": {
+      "tag": "input",
+      "attributes": {
+        "value": "Flower exhibition",
+        "maxlength": "45"
+      }
+    },
+    "day": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Mon",
+          "label": "Mon"
+        },
+        {
+          "value": "Tue",
+          "label": "Tue"
+        },
+        {
+          "value": "Wed",
+          "label": "Wed"
+        },
+        {
+          "value": "Thu",
+          "label": "Thu"
+        },
+        {
+          "value": "Fri",
+          "label": "Fri"
+        },
+        {
+          "value": "Sat",
+          "label": "Sat"
+        },
+        {
+          "value": "Sun",
+          "label": "Sun"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "week": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "event": "read trimmed fictional label",
+    "day": "read fixed weekday",
+    "add": "click: assign free model day"
+  },
+  "runtime": "event-calendar.js",
+  "illustration": "assets/event-calendar.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
