@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "component": "town-layout",
+  "scenario": "Source-specific Town Layout native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/9 USED"
+    },
+    {
+      "kind": "text",
+      "selector": "#legend",
+      "expected": "Garden: 0 \u00b7 Market: 0 \u00b7 Library: 0"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#map button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 USED"
+        },
+        {
+          "kind": "text",
+          "selector": "#legend",
+          "expected": "Garden: 1 \u00b7 Market: 0 \u00b7 Library: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#feature",
+        "value": "Market"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#map button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/9 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#map button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 USED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#map button:first-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#map button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#legend",
+          "expected": "Garden: 0 \u00b7 Market: 2 \u00b7 Library: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/9 USED"
+        }
+      ]
+    }
+  ]
+}
