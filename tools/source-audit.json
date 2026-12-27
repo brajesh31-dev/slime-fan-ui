@@ -1,0 +1,1136 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "6c8e60f11a37f761d1608246cb45eb8df7a0686b",
+  "repo": "brajesh31-dev/slime-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "b93e1444180077d0412413a7552a47330287400d7b936a163fd8a4f4a2435ab3",
+  "umbrellaBaseName": "slime-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "market-stalls",
+      "reasons": [
+        "CSS references excluded artwork assets/market-stalls.webp and JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "market-stalls/market-stalls.js": "ad2609fb62426dab12d3aa3f2d7e1a6c51d4e820223bf3c73b1825b4d211f8de",
+        "market-stalls/market-stalls.css": "38dbf8f55641b513ba9299cdc01e6d9734669ace238aa4404bf5d5b70aebd88e"
+      }
+    },
+    {
+      "slug": "welcome-letter",
+      "reasons": [
+        "JS hardcodes a franchise-branded download filename; original HTML also has named franchise defaults. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "welcome-letter/welcome-letter.js": "9d49c18f8e8f9237378ce6755af6fbb7d96bac5d9df60e16924939184ebdfc4a",
+        "welcome-letter/welcome-letter.css": "d38c7b1dfebd2e3bd58e2e0d0e2844e0e7be099d898d1ba2fe7efffa12e6a681"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "basket-share",
+      "baseName": "slime-basket-share",
+      "description": "Divide fictional produce units evenly into baskets, show leftover units and fill each basket visually.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "baskets",
+          "element": "div"
+        },
+        {
+          "id": "left",
+          "element": "p"
+        },
+        {
+          "id": "units",
+          "element": "input",
+          "type": "range",
+          "value": "23",
+          "min": "1",
+          "max": "60"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "basket-share/basket-share.js": "1f34b8cb31d39c6a57616a683e8bf46a1724179f236a59fdf6e8f62409f798a7",
+        "basket-share/basket-share.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc"
+      }
+    },
+    {
+      "slug": "civic-board",
+      "baseName": "slime-civic-board",
+      "description": "Advance fictional civic tasks through planned, underway and finished stages, with undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "civic-board/civic-board.js": "a59f52f4ee75ec0cfcf7e16b019e91bb12ceba78b77ebbcea28abfab5bc87103",
+        "civic-board/civic-board.css": "b72379831194df1d0b8ee3c341e1ec309cefb41c3ed4159c73dc6f976a9dbc35"
+      }
+    },
+    {
+      "slug": "crate-stack",
+      "baseName": "slime-crate-stack",
+      "description": "Calculate fictional storage crates needed for a quantity of goods; preview the stack and unused positions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stack",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "goods",
+          "element": "input",
+          "type": "range",
+          "value": "37",
+          "min": "1",
+          "max": "80"
+        },
+        {
+          "id": "capacity",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "crate-stack/crate-stack.js": "486e364ae092f56a558a42735cf6e20bf092bb52326300b9be942624b2e55dd6",
+        "crate-stack/crate-stack.css": "a1407bea05057b5c9aadd3213d9039a9e968a225a794fc16f2e480bd02755738"
+      }
+    },
+    {
+      "slug": "event-calendar",
+      "baseName": "slime-event-calendar",
+      "description": "Place fictional town events into a seven-day schedule, reject busy dates and remove events.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "week",
+          "element": "div"
+        },
+        {
+          "id": "event",
+          "element": "input",
+          "value": "Flower exhibition",
+          "maxlength": "45"
+        },
+        {
+          "id": "day",
+          "element": "select",
+          "options": [
+            {
+              "value": "Mon"
+            },
+            {
+              "value": "Tue"
+            },
+            {
+              "value": "Wed"
+            },
+            {
+              "value": "Thu"
+            },
+            {
+              "value": "Fri"
+            },
+            {
+              "value": "Sat"
+            },
+            {
+              "value": "Sun"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-calendar/event-calendar.js": "1874019100bf7a342aceaec9656dcb25da976ae982c2ce3aa84deb6f6900d49d",
+        "event-calendar/event-calendar.css": "7d8fc41f77ce7c3fadcc2cd4b3c3ae0f1a4d052c42ec4a739b9904ebab21dff7"
+      }
+    },
+    {
+      "slug": "fabric-display",
+      "baseName": "slime-fabric-display",
+      "description": "Build a decorative fictional fabric stall display with adjustable stripe width, color and pattern direction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fabric",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "5",
+          "max": "35"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#167f80"
+            },
+            {
+              "value": "#c99354"
+            },
+            {
+              "value": "#72965d"
+            }
+          ]
+        },
+        {
+          "id": "direction",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "90"
+            },
+            {
+              "value": "45"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fabric-display/fabric-display.js": "0217c06d7b01c12d9a94c7ca3a0f917a5308b435f510c5247989d1eed890e5ff",
+        "fabric-display/fabric-display.css": "098359ff341930c2587a5c6a8cfb1e88afd550b29bcae9ffd526061c708e6dc5"
+      }
+    },
+    {
+      "slug": "fruit-pairs",
+      "baseName": "slime-fruit-pairs",
+      "description": "Reveal decorative fruit cards to match four pairs, hide unmatched cards and restart.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fruit-pairs/fruit-pairs.js": "94efc394f4596a69e24089816f5025ba36b2b169d503cf429b65c1ae10911730",
+        "fruit-pairs/fruit-pairs.css": "e3b53b55deb312a9b297f671cfdb5f749fe99ed10a1669c3dab2d0297e1d3f3b"
+      }
+    },
+    {
+      "slug": "garden-maze",
+      "baseName": "slime-garden-maze",
+      "description": "Guide a fictional paper marker through a garden maze, prevent movement into blocked cells and count steps.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "maze",
+          "element": "div"
+        },
+        {
+          "id": "moves",
+          "element": "p"
+        },
+        {
+          "id": "up",
+          "element": "button"
+        },
+        {
+          "id": "down",
+          "element": "button"
+        },
+        {
+          "id": "left",
+          "element": "button"
+        },
+        {
+          "id": "right",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-maze/garden-maze.js": "7e2463647c94b8dd326bb6a2cc1631d69a1751df90a5498891a4870d6381199f",
+        "garden-maze/garden-maze.css": "a2ca3c6d47928eb96a67038407ca88cb26821bb16ffea5fe83313747efbc6ede"
+      }
+    },
+    {
+      "slug": "garden-paths",
+      "baseName": "slime-garden-paths",
+      "description": "Compare fictional garden paths by a chosen stop and calculate their decorative map distances.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "path-map",
+          "element": "svg",
+          "viewbox": "0 0 300 210",
+          "aria-label": "Fictional garden map"
+        },
+        {
+          "id": "distance",
+          "element": "p"
+        },
+        {
+          "id": "route",
+          "element": "select",
+          "options": [
+            {
+              "value": "direct"
+            },
+            {
+              "value": "fountain"
+            },
+            {
+              "value": "orchard"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-paths/garden-paths.js": "49c04780b387484d4fbcb0e00f001601ba47f40371cf207f15a6cd588db9e954",
+        "garden-paths/garden-paths.css": "1c38e742f9460e69cc2b3518bf952599e8489af42f5454809d679bd233eb2b6d"
+      }
+    },
+    {
+      "slug": "guest-rooms",
+      "baseName": "slime-guest-rooms",
+      "description": "Allocate fictional guest-room requests to rooms and show the number of available spaces.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rooms",
+          "element": "div"
+        },
+        {
+          "id": "guest",
+          "element": "input",
+          "value": "Travelers",
+          "maxlength": "40"
+        },
+        {
+          "id": "people",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "guest-rooms/guest-rooms.js": "78d8147075ae0812b069a066a30214740cde0c7524ab286f5059fbeffb670559",
+        "guest-rooms/guest-rooms.css": "143c9e58ca6f54d00b9de1f0dd1fb5ed562797531404451c5c55306356c37413"
+      }
+    },
+    {
+      "slug": "host-supplies",
+      "baseName": "slime-host-supplies",
+      "description": "Compare fictional guesthouse supply quantities with targets and calculate shortfalls.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "supplies",
+          "element": "div"
+        },
+        {
+          "id": "missing",
+          "element": "p"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Cups"
+            },
+            {
+              "value": "Napkins"
+            },
+            {
+              "value": "Trays"
+            }
+          ]
+        },
+        {
+          "id": "amount",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "50"
+        },
+        {
+          "id": "update",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "host-supplies/host-supplies.js": "8ef1678f6b4e9ef745937e40680ff35aaad0a68ca3df10e840996a290bd10703",
+        "host-supplies/host-supplies.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc"
+      }
+    },
+    {
+      "slug": "lantern-ornaments",
+      "baseName": "slime-lantern-ornaments",
+      "description": "Arrange purely decorative paper lantern ornaments with adjustable quantity, color and glow preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lanterns",
+          "element": "div"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "10"
+        },
+        {
+          "id": "glow",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Alternating"
+            },
+            {
+              "value": "Turquoise"
+            },
+            {
+              "value": "Honey"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-ornaments/lantern-ornaments.js": "908a322dd8cb49d01518d01a062222ef93fc9bfe45414fae8bb80cd98fa0cd04",
+        "lantern-ornaments/lantern-ornaments.css": "dea02f15066190334184589baa704762d88563936be1ed0114f222f41b7bbc5f"
+      }
+    },
+    {
+      "slug": "market-day",
+      "baseName": "slime-market-day",
+      "description": "Compare two fictional market activity times, show overlapping minutes on a live timeline.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "overlap",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "ad",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "35",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "bd",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "market-day/market-day.js": "8fc4b03b47f608ff3f76ca35b825a20dcf25eb262a9e1bd75fa8e3a02cae1900",
+        "market-day/market-day.css": "2be230c15959982b4a4db83827b3f33fe8a3e51d8cf70b5bce2799a6d19bc2b0"
+      }
+    },
+    {
+      "slug": "market-inventory",
+      "baseName": "slime-market-inventory",
+      "description": "Search and filter fictional market goods, sort by stock quantity and show matching items.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "goods",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Produce"
+            },
+            {
+              "value": "Craft"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "stock"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "market-inventory/market-inventory.js": "855e0772d38e5fa4fcccafb07ee8df5f897f9f8755bc16e2efceb0bfbddd2538",
+        "market-inventory/market-inventory.css": "dad5184f3615b42a197a744bcc9cf0998715a4c4728314e19a2f915723a764cc"
+      }
+    },
+    {
+      "slug": "market-ledger",
+      "baseName": "slime-market-ledger",
+      "description": "Record fictional market supply purchases against 80 points, prevent overspending and undo entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "balance",
+          "element": "p"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Paper banners",
+          "maxlength": "40"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "80"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "market-ledger/market-ledger.js": "47ae180f3731745103808ad70d81c59203faed780adfbde71fd81ead3c3fe3f5",
+        "market-ledger/market-ledger.css": "143c9e58ca6f54d00b9de1f0dd1fb5ed562797531404451c5c55306356c37413"
+      }
+    },
+    {
+      "slug": "napkin-pattern",
+      "baseName": "slime-napkin-pattern",
+      "description": "Design a fictional decorative napkin motif with adjustable repeated shapes and colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pattern",
+          "element": "div"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "2",
+          "max": "6"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "6"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "✿"
+            },
+            {
+              "value": "◆"
+            },
+            {
+              "value": "✦"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "napkin-pattern/napkin-pattern.js": "84d4f75dd752a5401f573fd4dd9a5c509d0ddec181dc37e1aa4ad2d553cc4843",
+        "napkin-pattern/napkin-pattern.css": "e0027dd987da03db91b64db7dd9bbac94dca901727a6bf274ee5733e792556eb"
+      }
+    },
+    {
+      "slug": "paper-strips",
+      "baseName": "slime-paper-strips",
+      "description": "Calculate how many equal decorative paper strips fit into a virtual sheet and view the remainder.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "strips",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "sheet",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "20",
+          "max": "100"
+        },
+        {
+          "id": "strip",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-strips/paper-strips.js": "444861cbca2a40ee5b2139ab2c4298bac4401c857a37eff741fd1095c65fc5a4",
+        "paper-strips/paper-strips.css": "ce5cd8849b2944b650d14fb2b8c7c55a76974562a17efab402a1b4d51de562a5"
+      }
+    },
+    {
+      "slug": "patchwork-tiles",
+      "baseName": "slime-patchwork-tiles",
+      "description": "Paint decorative textile squares with optional diagonal reflection, count colored tiles and undo strokes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "patchwork",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#167f80"
+            },
+            {
+              "value": "#c99354"
+            },
+            {
+              "value": "#72965d"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "patchwork-tiles/patchwork-tiles.js": "9426ec98ce1a290b45ec07d5782c12e381ab153ca64e275f30eb4c27e4b1577a",
+        "patchwork-tiles/patchwork-tiles.css": "a8e05eaefb8cc2ef70b88b8dc7355437f311128cb86d645dcff0dcbfe9edab91"
+      }
+    },
+    {
+      "slug": "planter-colors",
+      "baseName": "slime-planter-colors",
+      "description": "Arrange fictional decorative flowers in six planters, mix colors and remove individual plants.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "planters",
+          "element": "div"
+        },
+        {
+          "id": "flower",
+          "element": "select",
+          "options": [
+            {
+              "value": "Turquoise"
+            },
+            {
+              "value": "Pink"
+            },
+            {
+              "value": "Golden"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "planter-colors/planter-colors.js": "dde49596fc91f5cc8ee0b5a00b2f1837bb734e6e1d83dc596ff1039bfc254c49",
+        "planter-colors/planter-colors.css": "20e5f0594cfde156949964c0052ae9423ef3b35fcf5f001e5ff9954955b538aa"
+      }
+    },
+    {
+      "slug": "resource-chart",
+      "baseName": "slime-resource-chart",
+      "description": "Track fictional resource points across garden, craft and public-event goals; calculate the weighted total completion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "resources",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "p"
+        },
+        {
+          "id": "garden",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "craft",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "0",
+          "max": "15"
+        },
+        {
+          "id": "event",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "resource-chart/resource-chart.js": "24d828fe661354fa3b6288d20f7dea8f883fcf53ff65271919f6589d1461b937",
+        "resource-chart/resource-chart.css": "143c9e58ca6f54d00b9de1f0dd1fb5ed562797531404451c5c55306356c37413"
+      }
+    },
+    {
+      "slug": "seating-cards",
+      "baseName": "slime-seating-cards",
+      "description": "Assign fictional guests to six numbered seats, prevent duplicate bookings and release each seat.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "guest",
+          "element": "select",
+          "options": [
+            {
+              "value": "Guest A"
+            },
+            {
+              "value": "Guest B"
+            },
+            {
+              "value": "Guest C"
+            },
+            {
+              "value": "Guest D"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional names; examples neutral only."
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "seating-cards/seating-cards.js": "419a8fc04df4a6f06656db92dd644c276f9b759e4d81bf9c398ab80d677965a0",
+        "seating-cards/seating-cards.css": "2d44008f071fa5a3c4574ec3a9d1884f258127b528d5db950525ef9109bb835b"
+      }
+    },
+    {
+      "slug": "tea-table",
+      "baseName": "slime-tea-table",
+      "description": "Arrange fictional porcelain cup designs in eight tray positions, count occupied positions and clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "design",
+          "element": "select",
+          "options": [
+            {
+              "value": "Turquoise"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Honey"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-table/tea-table.js": "c53cc437fbea2a8ac13e36e5031ed6d4f19720d3af22855f667f622f8818235a",
+        "tea-table/tea-table.css": "1ee69ddc4b147f7a88138143f273454edca74b00252f580c9fd60b4033924a86"
+      }
+    },
+    {
+      "slug": "town-layout",
+      "baseName": "slime-town-layout",
+      "description": "Place fictional town features on a 3×3 map, choose feature type and count each placed type.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "div"
+        },
+        {
+          "id": "legend",
+          "element": "div"
+        },
+        {
+          "id": "feature",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Market"
+            },
+            {
+              "value": "Library"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "town-layout/town-layout.js": "b049fd8243ca36792abbe167effadda82143d9684dafe62e5b642cdd8f118ca1",
+        "town-layout/town-layout.css": "997edbcd6e941cbf7ffb9b3eacdcacc35080a7a4aa5abddb662346df4b8071ec"
+      }
+    },
+    {
+      "slug": "town-story",
+      "baseName": "slime-town-story",
+      "description": "Reorder four fictional market-day story captions, check the sequence and restore the initial puzzle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "story",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "town-story/town-story.js": "0597c0e6ba4f79abfef952ccc3f03a5671a668957f3ff1693751692aa2325a2b",
+        "town-story/town-story.css": "1c38e742f9460e69cc2b3518bf952599e8489af42f5454809d679bd233eb2b6d"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Seating Cards has neutral local fictional guest labels only. Market, guest room, garden map and craft controls are toy points/arithmetic and fictional previews, not actual business, transactions, bookings, records, travel/navigation or communications. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
